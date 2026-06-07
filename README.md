@@ -8,7 +8,7 @@ Quiz 2
 
 ###  README file
 
-On how to run calculator app
+On how to run calculator app (addition, subtraction, multiplication, and division) only.
 
 ```
 (Assuming you have conda already installed)
@@ -24,12 +24,12 @@ conda activate cs325
 ```
 
 ```
-python calculator.py
+python calculator.py 
 
-Pick an option between 1 and 3.
+Pick an option between 1 and 5.
 
-For options 1 and 2, when prompted, enter 2 real numbers.
+For options 1 and 4, when prompted, enter 2 real numbers.
 
-You can terminate this program by selecting option 3.
+You can terminate this program by selecting option 5.
 
 ```
